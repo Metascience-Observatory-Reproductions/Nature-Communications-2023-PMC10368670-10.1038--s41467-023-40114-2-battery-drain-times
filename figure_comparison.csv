@@ -1,0 +1,5 @@
+panel,column,n_file,n_reproduced,bar_published,file_mean,bar_minus_mean,bar_equals_mean,errbar_low_published,errbar_high_published,errbar_half_length,file_sd,errbar_equals_sd,file_sem,file_min,file_max,tolerance_min
+4g,KID_1,150,150,149.04,148.413,0.62,False,144.08,154.11,5.01,2.864,False,0.234,144,153,0.15
+4g,KID_2,150,150,152.76,153.293,-0.53,False,145.63,160.0,7.18,4.637,False,0.379,145,161,0.15
+4g,KID_3,150,150,155.72,155.853,-0.14,True,148.72,162.77,7.02,3.82,False,0.312,150,162,0.15
+4g,KID_4,150,150,155.21,156.047,-0.84,False,147.23,163.21,7.99,4.52,False,0.369,148,164,0.15
